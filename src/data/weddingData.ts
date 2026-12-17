@@ -15,17 +15,20 @@ import type {
   WellnessExperience,
 } from '../types/wedding';
 
+const BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+const asset = (p: string) => `${BASE}${p}`;
+
 export const IMAGES = {
-  mandap: '/src/assets/images/hero_indian_mandap_1797536887806.jpg',
-  ballroom: '/src/assets/images/hero_sangeet_ballroom_1797536888834.jpg',
-  beachSheet: '/src/assets/images/beach_couple_clean.jpg',
-  pool: '/src/assets/images/venue_infinity_pool_1797536889677.jpg',
-  haldi: '/src/assets/images/ceremony_mehendi_haldi_1797536890702.jpg',
-  culinary: '/src/assets/images/culinary_royal_banquet_1797536891078.jpg',
-  hotelBeach: '/src/assets/images/hotel_beach_resort_goa_1797538466898.jpg',
-  hotelTerrace: '/src/assets/images/hotel_cliff_terrace_goa_1797538468376.jpg',
-  hotelGrand: '/src/assets/images/hotel_grand_palace_goa_1797538468442.jpg',
-  hotelWing: '/src/assets/images/hotel_wing_suites_goa_1797538467188.jpg',
+  mandap: asset('/src/assets/images/hero_indian_mandap_1797536887806.jpg'),
+  ballroom: asset('/src/assets/images/hero_sangeet_ballroom_1797536888834.jpg'),
+  beachSheet: asset('/src/assets/images/beach_couple_clean.jpg'),
+  pool: asset('/src/assets/images/venue_infinity_pool_1797536889677.jpg'),
+  haldi: asset('/src/assets/images/ceremony_mehendi_haldi_1797536890702.jpg'),
+  culinary: asset('/src/assets/images/culinary_royal_banquet_1797536891078.jpg'),
+  hotelBeach: asset('/src/assets/images/hotel_beach_resort_goa_1797538466898.jpg'),
+  hotelTerrace: asset('/src/assets/images/hotel_cliff_terrace_goa_1797538468376.jpg'),
+  hotelGrand: asset('/src/assets/images/hotel_grand_palace_goa_1797538468442.jpg'),
+  hotelWing: asset('/src/assets/images/hotel_wing_suites_goa_1797538467188.jpg'),
 } as const;
 
 export const HERO_SLIDES = [
